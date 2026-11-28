@@ -39,7 +39,7 @@ flutter:
         package: com.keystone.ur_registry_flutter
         pluginClass: UrRegistryFlutterPlugin
       ios:
-        pluginClass: UrRegistryFlutterPlugin
+        pluginClass: SwiftUrRegistryFlutterPlugin
 
   # To add assets to your plugin package, add an assets section, like this:
   # assets:
